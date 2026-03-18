@@ -1,0 +1,45 @@
+{
+  "name": "better-merchant-feed",
+  "version": "0.0.0",
+  "description": "A better merchant feed library",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "clean": "rm -rf dist"
+  },
+  "files": [
+    "dist",
+    "package.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "merchant",
+    "feed",
+    "nextjs",
+    "typescript"
+  ],
+  "author": "programming-with-ia",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/programming-with-ia/better-merchant-feed.git"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.0",
+    "tsup": "^8.0.2",
+    "typescript": "^5.4.5"
+  }
+}
